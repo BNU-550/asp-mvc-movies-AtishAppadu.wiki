@@ -15,7 +15,9 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+*Github link*
+[https://github.com/BNU-550/asp-mvc-movies-AtishAppadu/tree/master]
+
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
  
